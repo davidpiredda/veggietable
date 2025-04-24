@@ -45,7 +45,7 @@
     ]
   },
   "devDependencies": {
-    "netlify-cli": "^18.0.0",
+    "netlify-cli": "^20.0.4",
     "prettier": "3.4.2"
   }
 }
